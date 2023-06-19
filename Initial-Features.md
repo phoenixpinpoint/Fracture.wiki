@@ -1,10 +1,10 @@
 Client
-   HTTP Client (cURL based)
+- HTTP Client (cURL based)
 
 Server
-   TBD
+- TBD
 
 Utils
-   HTTP Request
-   HTTP Response
-   JSON Parsing (JSMN)
+- HTTP Request
+- HTTP Response
+- JSON Parsing (JSMN based)
