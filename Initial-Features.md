@@ -9,5 +9,5 @@ Utils
 - HTTP Response
 - JSON Parsing (JSMN based)
 
-Expiramental
+Experimental
 - Process Manager
